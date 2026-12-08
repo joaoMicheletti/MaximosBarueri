@@ -1,0 +1,139 @@
+
+<!--    
+
+    /$$ /$$    /$$                /$$$$$$             /$$$$$$   /$$                                                       /$$ /$$   
+   /$$/| $$   | $$               /$$__  $$           /$$__  $$ | $$                                                      /$$/|  $$  
+  /$$/ | $$   | $$ /$$$$$$/$$$$ | $$  \__/  /$$$$$$ | $$  \__//$$$$$$   /$$  /$$  /$$  /$$$$$$   /$$$$$$   /$$$$$$      /$$/  \  $$ 
+ /$$/  |  $$ / $$/| $$_  $$_  $$|  $$$$$$  /$$__  $$| $$$$   |_  $$_/  | $$ | $$ | $$ |____  $$ /$$__  $$ /$$__  $$    /$$/    \  $$
+|  $$   \  $$ $$/ | $$ \ $$ \ $$ \____  $$| $$  \ $$| $$_/     | $$    | $$ | $$ | $$  /$$$$$$$| $$  \__/| $$$$$$$$   /$$/      /$$/
+ \  $$   \  $$$/  | $$ | $$ | $$ /$$  \ $$| $$  | $$| $$       | $$ /$$| $$ | $$ | $$ /$$__  $$| $$      | $$_____/  /$$/      /$$/ 
+  \  $$   \  $/   | $$ | $$ | $$|  $$$$$$/|  $$$$$$/| $$       |  $$$$/|  $$$$$/$$$$/|  $$$$$$$| $$      |  $$$$$$$ /$$/      /$$/  
+   \__/    \_/    |__/ |__/ |__/ \______/  \______/ |__/        \___/   \_____/\___/  \_______/|__/       \_______/|__/      |__/   
+                                                                                                                                    
+                                                                                                                                    
+     Nos siga em nossa rede social:  https://www.instagram.com/vm_software/                                                                                                                               
+                                                                                                                                   
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/logo.webp" type="image/x-icon" />
+    <meta name="description" content="Há mais de 5 anos no mercado, atendendo clientes de referência com sites, sistemas web, landing pages e apps sob medida." />
+    <title>Burger Experience</title>
+    <link rel="stylesheet" href="./css/burger-carousel.css">
+</head>
+
+<body>
+
+    <header class="headerPege">
+        <div class="containerHeader">
+            <div class="Logo">
+                <img class="headerLogo" src="assets/logo.webp" >
+            </div>
+            <nav class="menu">
+                <a class="LinkMenu" href="index.html">Home</a>
+                <a class="LinkMenu" href="./pages/place.html">Sobre</a>
+                <a class="LinkMenu" href="./pages/about.html">Cardapio</a> 
+                <a class="iconMeu" href="https://www.instagram.com/veronicalindo_unhas?lqvp=ODh2eHVrajN2em1s" target="_blank" ><img class="headerLogo" src="assets/logoInsta.webp" ></a>
+                <a class="iconMeu" href="https://api.whatsapp.com/message/JFYVSRCL2ZPAN1?autoload=1&app_absent=0" target="_blank" ><img class="headerLogo" src="assets/whatslogo.webp" ></a>
+                
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="burger-home" id="burgerHome">
+
+            <!-- HERO -->
+            <div class="burger-hero">
+
+                <img
+                    src="./assets/hero-01.webp"
+                    alt="Hambúrguer em destaque"
+                    class="hero-background"
+                    id="heroImage"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        EXPERIÊNCIA ARTESANAL
+                    </span>
+
+                    <h1 id="heroTitle">
+                        O sabor que transforma sua experiência.
+                    </h1>
+
+                    <p id="heroDescription">
+                        Ingredientes selecionados e hambúrgueres
+                        preparados para surpreender.
+                    </p>
+
+                    <a href="#cardapio" class="hero-button">
+                        CONHEÇA NOSSO CARDÁPIO
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMAÇÕES DO PRODUTO -->
+            <div class="burger-information">
+
+                <span class="product-counter" id="productCounter">
+                    01 / 04
+                </span>
+
+                <h2 id="productName">
+                    Classic Burger
+                </h2>
+
+                <p id="productDescription">
+                    Um clássico artesanal preparado com ingredientes
+                    selecionados.
+                </p>
+
+            </div>
+
+
+            <!-- VITRINE ORBITAL -->
+            <div class="burger-showcase">
+
+                <div class="orbit-container">
+
+                    <div class="orbit-track" id="orbitTrack">
+
+                        <!-- Os quatro produtos serão criados pelo JS -->
+
+                    </div>
+
+                    <div class="orbit-center"></div>
+
+                </div>
+
+                <button
+                    class="next-burger"
+                    id="nextBurger"
+                    type="button"
+                    aria-label="Próximo hambúrguer"
+                >
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./js/burger-carousel.js"></script>
+
+</body>
+</html>
