@@ -5,67 +5,67 @@
 
 const burgers = [
     {
-        name: "Classic Burger",
+        name: "GRAND BACON",
 
         description:
-            "Pão brioche, blend artesanal, queijo cheddar e molho especial da casa.",
+            "1 Hanbúrguer, Queijo Prato, Bacon e Molho à escolha",
 
         heroTitle:
-            "O clássico que conquista no primeiro sabor.",
+            "GRAND BACON",
 
         heroDescription:
             "Uma combinação irresistível de ingredientes selecionados e preparo artesanal.",
 
-        image: "./assets/burger-01.webp",
-        hero: "./assets/hero-01.webp"
+        image: "./assets/burguer01.webp",
+        hero: "./assets/burguer01.webp"
     },
 
     {
-        name: "Bacon Burger",
+        name: "MISTER SALAD",
 
         description:
-            "Blend artesanal, queijo derretido, bacon crocante e molho exclusivo.",
+            "Blend artesanal, perfeito para à sua dieta.",
 
         heroTitle:
-            "Uma experiência irresistível para os amantes de bacon.",
+            "MISTER SALAD",
 
         heroDescription:
             "A combinação perfeita entre suculência, crocância e muito sabor.",
 
         image: "./assets/burger-02.webp",
-        hero: "./assets/hero-02.webp"
+        hero: "./assets/burger-02.webp"
     },
 
     {
-        name: "Double Burger",
+        name: "PRIME CHEESE",
 
         description:
-            "Dois blends artesanais, queijo cheddar e ingredientes frescos.",
+            "1 Hanbúrguer, Queijo, Prato, Bacon, Catupiry, Cebola Roxa e Molho à escolha",
 
         heroTitle:
-            "Dobro de sabor. Uma experiência extraordinária.",
+            "PRIME CHEESE",
 
         heroDescription:
             "Para quem acredita que um hambúrguer nunca é suficiente.",
 
         image: "./assets/burger-03.webp",
-        hero: "./assets/hero-03.webp"
+        hero: "./assets/burger-03.webp"
     },
 
     {
-        name: "BBQ Burger",
+        name: "BEST BEEF",
 
         description:
-            "Blend artesanal, cebola caramelizada, queijo e molho barbecue.",
+            "1 Hanbúrguer, 2 Fatias de Queijo Prato e Molho à escolha",
 
         heroTitle:
-            "O sabor marcante do verdadeiro barbecue.",
+            "BEST BEEF",
 
         heroDescription:
             "Uma combinação especial com personalidade em cada mordida.",
 
         image: "./assets/burger-04.webp",
-        hero: "./assets/hero-04.webp"
+        hero: "./assets/burger-04.webp"
     }
 ];
 

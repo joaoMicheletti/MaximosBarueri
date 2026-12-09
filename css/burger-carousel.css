@@ -106,7 +106,13 @@ body {
 
     gap: 35px;
 
-    background: #171717;
+    
+    background-image: url(../assets/bg.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    backdrop-filter: blur(10px);
+    backdrop-filter: blur(8px);
     overflow: hidden;
 }
 
@@ -314,8 +320,8 @@ body {
 .orbit-item {
     position: absolute;
 
-    width: 170px;
-    height: 170px;
+    width: 250px;
+    height: 250px;
 
     left: 50%;
     top: 50%;
@@ -492,8 +498,8 @@ body {
     }
 
     .orbit-item {
-        width: 135px;
-        height: 135px;
+        width: 300px;
+        height: 300px;
     }
 }
 
@@ -571,7 +577,7 @@ footer*/
 
 .footer-section {
     width: 100%;
-    background: linear-gradient(135deg, #24151e, #000000, #24151e);
+    background: linear-gradient(135deg, #252124, #000000, #252124);
     color: #fff;
     padding: 55px 8% 20px;
     position: relative;
