@@ -288,14 +288,13 @@ body {
 .orbit-container {
     position: relative;
 
-    width: min(100%, 450px);
+    width: min(80%, 450px);
     aspect-ratio: 1 / 1;
 }
 
 .orbit-track {
     position: absolute;
     inset: 0;
-
     border-radius: 50%;
 }
 
@@ -309,7 +308,7 @@ body {
 
     border: 1px dashed rgba(255, 255, 255, 0.17);
 
-    border-radius: 50%;
+    border-radius: 100%;
 }
 
 
@@ -320,8 +319,8 @@ body {
 .orbit-item {
     position: absolute;
 
-    width: 250px;
-    height: 250px;
+    width: 270%;
+    height: 270px;
 
     left: 50%;
     top: 50%;
@@ -339,6 +338,7 @@ body {
 }
 
 .orbit-item img {
+    margin-top: 40px;
     width: 100%;
     height: 100%;
 
@@ -371,7 +371,7 @@ body {
 
     transform: translate(-50%, -50%) scale(0.72);
 
-    opacity: 0.7;
+    opacity: 0.3;
     filter: brightness(0.75);
 
     z-index: 3;
@@ -385,7 +385,7 @@ body {
 
     transform: translate(-50%, -50%) scale(0.62);
 
-    opacity: 0.48;
+    opacity: 0.4;
     filter: brightness(0.6);
 
     z-index: 2;
@@ -399,7 +399,7 @@ body {
 
     transform: translate(-50%, -50%) scale(0.72);
 
-    opacity: 0.7;
+    opacity: 0.4;
     filter: brightness(0.75);
 
     z-index: 3;
@@ -421,7 +421,7 @@ body {
 
     transform: translate(-50%, -50%);
 
-    background: #e69b25;
+    background: #ffffff;
     border-radius: 50%;
 
     box-shadow: 0 0 25px rgba(230, 155, 37, 0.8);
@@ -442,7 +442,7 @@ body {
     width: 52px;
     height: 52px;
 
-    margin-top: 15px;
+    margin-top: 20px;
 
     background: #e69b25;
     color: #171717;
@@ -455,6 +455,7 @@ body {
     transition:
         transform 0.3s ease,
         background 0.3s ease;
+    z-index: 5;
 }
 
 .next-burger span {
@@ -525,7 +526,7 @@ body {
     .burger-information {
         grid-column: auto;
         grid-row: auto;
-
+        margin-top: -60px;
         padding: 10px 5px;
     }
 
@@ -535,12 +536,12 @@ body {
     }
 
     .orbit-container {
-        width: min(100%, 390px);
+        width: min(50%, 200px);
     }
 
     .orbit-item {
-        width: 115px;
-        height: 115px;
+        width: 200px;
+        height: 200px;
     }
 
     .burger-information h2 {
